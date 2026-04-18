@@ -116,7 +116,7 @@ for person, friends in responses.items():
             edges.add(edge_key)
 
 #net.barnes_hut(gravity=-8000, central_gravity=0.3, spring_length=200)
-net.write_html("seating_plan_interactive.html")
+net.write_html("index.html")
 
-with open("seating_plan_interactive.html", "a") as f:
+with open("index.html", "a") as f:
     f.write("<script type='text/javascript'>network.on('stabilizationIterationsDone', function() { network.setOptions( { physics: false } ); });</script>")
