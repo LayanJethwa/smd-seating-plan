@@ -3,7 +3,7 @@ responses = {
   "Alena Parsons": ["Genevieve Gilmore", "Dylan Read", "Milena Dharmadasa", "Sai-Isha Patel", "Sophie Perez"],
   "Alex Vermaak": ["Sam Chung", "George Hannam", "Tiernan Maguire", "Siya Rao", "Eva Lloyd", "Lara Gamble", "An Vu"],
   "Amelia Higginbottom": ["Layan Jethwa"],
-  "An Vu": ["Lara Gamble", "Helena Willmott", "Sam Chung", "Alex Vermaak", "Ellen Simpson", "Eva Lloyd", "Siya Rao"],
+  "An Vu": ["Lara Gamble", "Helena Willmott", "Sam Chung", "Alex Vermaak", "Ellie Simpson", "Eva Lloyd", "Siya Rao"],
   "Anelise Dlamini": ["Helena Willmott", "Eva Lloyd", "Sai-Isha Patel", "Siya Rao"],
   "Annie Stevens": ["Emily Eraut", "Chloe Preston-Greaves"],
   "Asha Cooper": ["Emily Eraut", "Annie Stevens", "Ellie Simpson", "Drew Palmer", "Chloe Preston-Greaves"],
