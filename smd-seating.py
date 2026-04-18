@@ -27,7 +27,7 @@ responses = {
   "James Wright": [],
   "Jeremy Tam": ["James Wright", "Gigi Law"],
   "Lara Gamble": ["An Vu", "Helena Willmott", "Eva Lloyd", "Sam Chung", "Alex Vermaak"],
-  "Layan Jethwa": ["James Wright", "Henry Smail", "Morris Walker", "Alastair Stevenson", "Josh Cox", "Zaki Esson"],
+  "Layan Jethwa": ["Dylan Read", "Sophie Perez", "Maisie Fryer", "Amelia Higginbottom", "Genevieve Gilmore", "Alena Parsons", "Hugo Janes"],
   "Lucy McDonald": ["Natalie French", "Tiyani Chauhan", "Sophie Perez"],
   "Maisie Fryer": ["Sophie Perez", "Lucy McDonald"],
   "Milena Dharmadasa": ["Diya Vidyasakar", "Alena Parsons", "Amelia Higginbottom"],
