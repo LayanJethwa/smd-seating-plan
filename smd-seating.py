@@ -11,17 +11,22 @@ responses = {
   "Chloe Preston-Greaves": ["Emily Eraut", "Annie Stevens", "Drew Palmer"],
   "Christopher Reeves": ["Robin Andrews", "Oliver Brennan"],
   "Daniel Bowe": ["Henry Smail", "James Wright"],
+  "Daniel Cave": ["Shravan Rosh Rajendran", "Alastair Stevenson", "Christopher Reeves"],
+  "David Sturla": ["Sai-Isha Patel", "Anelise Dlamini", "Helena Willmott", "Jacob Riddleston"],
   "Diya Vidyasakar": ["Milena Dharmadasa"],
   "Drew Palmer": ["Chloe Preston-Greaves", "Emily Eraut", "Annie Stevens"],
   "Dylan Read": ["Genevieve Gilmore", "Hugo Janes", "Sophie Perez", "Alena Parsons"],
-  "Edward Black": ["James Wright", "Layan Jethwa", "Jacob Riddleston", "Ewan McKittrick", "Shey Shah-Thakerar"],
-  "Emily Eraut": ["Annie Stevens", "Chloe Preston-Greaves", "Asha Cooper", "Meghna Sunkara", "Ellie Simpson", "Drew Palmer"],
+  "Edward Black": ["James Wright", "Layan Jethwa", "Jacob Riddleston", "Shey Shah-Thakerar"],
+  "Ellie Simpson": ["An Vu", "Lara Gamble", "Helena Willmott", "Eva Lloyd"],
+  "Emily Eraut": ["Annie Stevens", "Chloe Preston-Greaves", "Asha Cooper", "Ellie Simpson", "Drew Palmer"],
   "Eva Lloyd": ["Siya Rao", "An Vu", "Alex Vermaak", "George Hannam", "Tiernan Maguire", "Lara Gamble", "Helena Willmott", "Anelise Dlamini"],
   "Genevieve Gilmore": ["Alena Parsons", "Dylan Read", "Sophie Perez", "Hugo Janes", "Maisie Fryer"],
   "George Hannam": ["Alex Vermaak", "Sam Chung"],
   "Gigi Law": [],
   "Helena Willmott": ["Sai-Isha Patel", "Anelise Dlamini", "An Vu", "Eva Lloyd", "Siya Rao", "Lara Gamble"],
   "Henry Smail": ["James Wright", "Layan Jethwa", "Daniel Bowe", "Zaki Esson", "Christopher Reeves", "Robin Andrews", "Jeremy Tam", "Tiernan Maguire", "Oliver Brennan"],
+  "Holly Hutchinson": [],
+  "Hugo Janes": ["Dylan Read", "Amelia Higginbottom", "Layan Jethwa", "Genevieve Gilmore", "Sai-Isha Patel", "Alena Parsons"],
   "Isobel Mooney": ["Holly Hutchinson"],
   "Jacob Riddleston": [],
   "James Wright": [],
@@ -35,17 +40,20 @@ responses = {
   "Morris Walker": ["Robin Andrews", "Layan Jethwa", "Genevieve Gilmore", "Alena Parsons", "An Vu", "James Wright", "Christopher Reeves"],
   "Natalie French": ["Lucy McDonald"],
   "Oliver Brennan": ["Christopher Reeves", "Robin Andrews"],
-  "Ritesh Mistry": ["Sahil Joshi", "Layan Jethwa", "Shravan Rosh Rajendran", "Dhian Shah"],
+  "Ritesh Mistry": ["Sahil Joshi", "Layan Jethwa", "Shravan Rosh Rajendran"],
   "Robin Andrews": ["Christopher Reeves", "Oliver Brennan"],
-  "Saif Khan": ["Shey Shah-Thakerar", "Ewan McKittrick"],
+  "Sahil Joshi": ["Layan Jethwa", "Ritesh Mistry", "Shravan Rosh Rajendran", "James Wright"],
+  "Saif Khan": ["Shey Shah-Thakerar"],
   "Sai-Isha Patel": ["Helena Willmott", "David Sturla", "Anelise Dlamini", "Eva Lloyd"],
   "Sam Chung": ["Alex Vermaak", "Tiernan Maguire", "Eva Lloyd", "Lara Gamble", "Siya Rao", "George Hannam", "An Vu"],
+  "Shey Shah-Thakerar": ["Saif Khan"],
   "Shravan Rosh Rajendran": ["Layan Jethwa", "Sahil Joshi", "Ritesh Mistry"],
   "Siya Rao": ["Eva Lloyd", "An Vu", "Alex Vermaak", "George Hannam", "Tiernan Maguire", "Lara Gamble", "Helena Willmott", "Anelise Dlamini"],
   "Sophie Perez": ["Maisie Fryer", "Tiyani Chauhan", "Lucy McDonald", "Genevieve Gilmore", "Alena Parsons", "Milena Dharmadasa", "Natalie French"],
   "Tiernan Maguire": ["Sam Chung", "Alex Vermaak"],
+  "Tiyani Chauhan": ["Sophie Perez"],
   "William Barbour": ["Jacob Riddleston", "Miller Waters"],
-  "Zaki Esson": ["Hugo Janes", "Alex Kirke", "Morris Walker"]
+  "Zaki Esson": ["Hugo Janes", "Morris Walker"]
 }
 
 from pyvis.network import Network
@@ -115,8 +123,17 @@ for person, friends in responses.items():
                 net.add_edge(person, friend, color="#000000")
             edges.add(edge_key)
 
-#net.barnes_hut(gravity=-8000, central_gravity=0.3, spring_length=200)
 net.write_html("index.html")
 
 with open("index.html", "a") as f:
     f.write("<script type='text/javascript'>network.on('stabilizationIterationsDone', function() { network.setOptions( { physics: false } ); });</script>")
+
+'''
+Tiernan, Alex V, Sam, George, Siya, Eva, An, Lara, Ellie (9)
+Anelise, Sai-Isha, David, Helena, Sophie, Maisie, Tiyani, Lucy, Nat (9)
+Asha, Emily, Annie, Drew, Chloe, Issy, Holly (7)
+Jacob, William, Miller, Shey, Saif, Edward (6)
+Henry, Zaki, Morris, Shravan, Ritesh, Sahil, James, Jeremy, Gigi (9)
+Robin, Ollie, Chris, Dan B, Alastair, Ben, Dan C (7)
+Layan, Dylan, Genevieve, Alena, Amelia, Milena, Diya, Hugo (8)
+'''
